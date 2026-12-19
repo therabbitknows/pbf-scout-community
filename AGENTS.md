@@ -43,3 +43,7 @@ change; none is authorized.
 
 Report evidence as `VERIFIED`, `NOT VERIFIED`, or `BLOCKED`. Do not claim a
 deployment, device test, or integration result that was not observed.
+Use US English (en-US) for newly authored responses, documentation, UI copy,
+and code comments. Preserve proper names, quoted evidence, code identifiers,
+and existing historical records. Follow the current operations index for
+source and review status.

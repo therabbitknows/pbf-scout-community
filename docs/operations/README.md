@@ -4,8 +4,15 @@
 - Owner: PBF Scout / Wearables
 - Audience: contributors and approved operators
 - Source base revision: `ce79770`
-- Last verified: 2026-09-20 against `origin/main`
+- Last verified: 2026-12-19 against `origin/main`
 - Reviewed revision: `PENDING` until the approved merge revision is recorded
+
+## December 19 source checkpoint
+
+Shared main remains at `ce79770`. Policy PR #1 remains under review. The
+documented reference service returned HTTP 200 for health and 503 for
+readiness on December 19. Provider configuration and active-session/device
+acceptance require separate verification. Keep this index public-safe.
 
 This public repository is canonical only for its public community-app surface.
 Private operational records stay in their respective private GitHub

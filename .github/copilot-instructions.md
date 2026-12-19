@@ -27,3 +27,7 @@ reviewed change; none is authorized.
 External deployment, access, device, publish, and service changes require
 explicit approval. Preserve dirty worktrees and report `VERIFIED`,
 `NOT VERIFIED`, and `BLOCKED` based on direct evidence.
+Use US English (en-US) for newly authored responses, documentation, UI copy,
+and code comments. Preserve proper names, quoted evidence, code identifiers,
+and existing historical records. Follow the current operations index for
+source and review status.
